@@ -1,3 +1,14 @@
+---
+title:  "Running shoes for fat people"
+date: 2026-01-25
+description: "The story on how I started running."
+excerpt: ""
+layout: single
+header:
+  teaser: "/assets/images/2026-12-19-running-origin"
+categories: [Personal]
+---
+
 # "Running shoes for fat people, please"
 
 *How I started running ten years ago, thanks to one blunt piece of advice over lunch.*
@@ -26,7 +37,7 @@ I walked out with my first pair of ASICS Gel-Nimbus 18, in red, black and white.
 
 And once you've bought the shoes, it feels a bit silly not to use them.
 
-![ASICS Gel Nimbus 18 in 2026](/assets/images/asics-gel-nimbus-18-2016.jpg)
+![ASICS Gel Nimbus 18 in 2026](/assets/images/2026-12-19-running-origin/asics-gel-nimbus-18-2016.jpg)
 
 ## 2 km, then 3, then 4, then 5
 
@@ -42,7 +53,7 @@ One of my proudest moments was at SUSECON in Prague, where I managed a "5 of 5 o
 
 I'm still buying ASICS Gel-Nimbus, now on version 28. Note, the 27 in hte pic have more than 1,000 Km of running!. Along the way I also got a Garmin. First a Forerunner 55, the cheapest one, and honestly, it was really good. Now I wear a Garmin Instinct Solar Tactical, mostly because it reminds me of the Casio G-Shock I had as a kid.
 
-![ASICS Gel Nimbus 27 & 28](/assets/images/asics-gel-nimbus-28_27-2026.jpg)
+![ASICS Gel Nimbus 27 & 28](/assets/images/2026-12-19-running-origin/asics-gel-nimbus-28_27-2026.jpg)
 
 Looking back, it's funny how it all hangs on one lunch and one slightly embarrassing sentence. I'd heard my colleagues talk about running plenty of times before, and it never moved me. What moved me was someone giving me permission to start exactly as I was.
 
