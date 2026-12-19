@@ -2,7 +2,7 @@
 title:  "Running shoes for fat people"
 date: 2026-12-19
 description: "The story on how I started running."
-excerpt: ""
+excerpt: "The story on how I started running."
 layout: single
 header:
   teaser: "/assets/images/2026-12-19-running-origin"
