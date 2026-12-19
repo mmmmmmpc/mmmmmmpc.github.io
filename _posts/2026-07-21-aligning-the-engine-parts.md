@@ -3,8 +3,8 @@ title: "Aligning the Engine Parts: Transparency and Synchronization in the Linux
 date: 2026-07-21
 categories: [Team, SUSE, Open Source]
 author: "Miguel Pérez Colino"
-description: "A test post to verify the site configuration."
-excerpt: "Testing the post layout and image rendering on the site."
+description: "On how management, product and engineering get together."
+excerpt: "On how management, product and engineering get together."
 layout: single
 header:
   teaser: "/assets/images/2026-07-21-aligning-the-engine-parts/Lockheed_SR-71_Blackbird.jpg"
