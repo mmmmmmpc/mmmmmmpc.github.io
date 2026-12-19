@@ -51,7 +51,7 @@ There have been good years and not-so-good years. Some seasons I've run four day
 
 One of my proudest moments was at SUSECON in Prague, where I managed a "5 of 5 of 5": 5 km every day, five days in a row, Monday to Friday. Two of those days were on a treadmill, but they count. The guy who once needed to run, walk and run again just to reach 4 km was now running 5 km every morning of a conference week.
 
-I'm still buying ASICS Gel-Nimbus, now on version 28. Note, the 27 in hte pic have more than 1,000 Km of running!. Along the way I also got a Garmin. First a Forerunner 55, the cheapest one, and honestly, it was really good. Now I wear a Garmin Instinct Solar Tactical, mostly because it reminds me of the Casio G-Shock I had as a kid.
+I'm still buying ASICS Gel-Nimbus, now on version 28. Note, the Gel-Nimbus 27 in the pic have more than 1,000 Km of running!. Along the way I also got a Garmin. First a Forerunner 55, the cheapest one, and honestly, it was really good. Now I wear a Garmin Instinct Solar Tactical, mostly because it reminds me of the Casio G-Shock I had as a kid.
 
 ![ASICS Gel Nimbus 27 & 28](/assets/images/2026-12-19-running-origin/asics-gel-nimbus-28_27-2026.jpg)
 
